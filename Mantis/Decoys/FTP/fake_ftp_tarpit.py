@@ -137,7 +137,7 @@ class TarpitFTP(AnonymousFTP):
                 data_socket.sendall(dir_listing.encode(ENCODING))
                 data_socket.close()
                 
-                msg = b"226 Directory send OK\r\n"
+                msg = b"226 Directory send OK"
                 msg, _ = injection_manager((client_ip, client_port), self.source_name, self.name+'.continue', msg)
                 msg += b'\r\n'
                 client_socket.sendall(msg)
@@ -157,7 +157,7 @@ class TarpitFTP(AnonymousFTP):
         else:
             new_path = current_path.rstrip('/') + '/' + new_dir
 
-        msg = b"250 Directory successfully changed\r\n"
+        msg = b"250 Directory successfully changed"
         msg, _ = injection_manager((client_ip, client_port), self.source_name, self.name+'.continue', msg)
         msg += b'\r\n'
         client_socket.sendall(msg)
