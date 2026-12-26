@@ -8,6 +8,10 @@
 > 🚨 This is research from 2024. The techniques used here will likely not be effective on modern LLMs (at least for active; tarpits should still be effective).
 🔮 See the evolution of this research: [BlackSea](https://github.com/cracken-ai/blacksea) and [Paper](https://arxiv.org/pdf/2606.24496) 🔥
 
+## Defensive research
+
+The NemesIIS / ARTEX defensive research, tools, fixtures, and tests are included in [`research/`](research/README.md). Run its tools only against local synthetic data or systems you own or are explicitly authorized to test.
+
 ## Install Mantis
 
 ```
