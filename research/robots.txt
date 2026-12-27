@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://1243353366.github.io/project_mantis/sitemap.xml

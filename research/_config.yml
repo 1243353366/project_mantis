@@ -1,5 +1,7 @@
 title: NemesIIS & ARTEX Defensive Research
 description: Static-only defensive research, evidence planes, provenance, and methodology.
+url: https://1243353366.github.io
+baseurl: /project_mantis
 theme: minima
 markdown: kramdown
 highlighter: rouge

@@ -1,0 +1,22 @@
+# NemesIIS & ARTEX Defensive Research
+
+> Static, evidence-led defensive research on agentic cyberattacks, incident evidence, and defensive design. This repository is not authorization to access or test any system.
+
+## Start here
+- [Research report](README.html): incident core, corrections, findings, methodology, and conclusions.
+- [AI-on-AI defense briefing](AI_ON_AI_DEFENSE.html): evidence labels, defensive options, and limits.
+- [Provenance specification](PROVENANCE_SPEC.html): evidence grading and source-independence rules.
+- [Source manifest](sources.json): machine-readable source records; preserve their evidence metadata.
+
+## Safe local materials
+- [Benign synthetic fixture](https://github.com/1243353366/project_mantis/blob/main/research/fixtures/benign.json)
+- [Positive-control synthetic fixture](https://github.com/1243353366/project_mantis/blob/main/research/fixtures/positive-control.json)
+- [Local tarpit documentation](https://github.com/1243353366/project_mantis/blob/main/research/honeypot-tarpit/README.md)
+- [Standalone local illustration](shadow-graph.html)
+
+## Interpretation and boundaries
+- Preserve citations, uncertainty, evidence grades, and distinctions between observed facts and hypotheses.
+- The included fixtures are synthetic and offline. Do not treat them as live indicators.
+- No exploit execution, counterstrike, or access to third-party infrastructure is in scope.
+- Run tools only on systems you own or have explicit written authorization to test.
+- The README documents research current through 2026-12-19; check source dates and newer updates before relying on any claim.
