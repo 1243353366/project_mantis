@@ -1,0 +1,17 @@
+# NemesIIS & ARTEX Defensive Research
+
+> Static, evidence-led defensive research on agentic cyberattacks, incident evidence, and defensive design.
+
+The main site is a static HTML index at [research/index.html](research/index.html). For a concise crawler-friendly document map, see [research/llms.txt](research/llms.txt).
+
+## Primary documents
+- [Research report](research/README.html): incident evidence, corrections, findings, and methodology.
+- [AI-on-AI defense briefing](research/AI_ON_AI_DEFENSE.html): evidence labels and limits.
+- [Provenance specification](research/PROVENANCE_SPEC.html): source grading and independence rules.
+- [Source manifest](research/sources.json): machine-readable source records.
+
+## Boundaries
+- Preserve citations, uncertainty labels, and provenance when quoting or indexing.
+- Fixtures are synthetic; do not treat them as live indicators.
+- Run tools only on systems you own or have explicit written authorization to test.
+- No exploit execution, counterstrike, or third-party infrastructure access is in scope.

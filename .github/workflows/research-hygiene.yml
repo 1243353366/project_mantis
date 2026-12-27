@@ -44,13 +44,13 @@ jobs:
           python-version: "3.12"
 
       - name: Install and run pytest
-        working-directory: base
+        working-directory: base/research
         run: |
-          python3 -m pip install -r requirements-dev.txt -r honeypot-tarpit/requirements.txt -r honeypot-tarpit/requirements-dev.txt
+          python3 -m pip install -r ../requirements.txt -r requirements-dev.txt -r honeypot-tarpit/requirements.txt -r honeypot-tarpit/requirements-dev.txt
           python3 -m pytest -q tests
 
       - name: Validate all
-        working-directory: base
+        working-directory: base/research
         run: python3 tools/validate_all.py
 
       - name: Run read-only audit
@@ -61,11 +61,11 @@ jobs:
           set -euo pipefail
           report_file="$RUNNER_TEMP/research-hygiene-report.md"
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
-            python3 base/tools/research_hygiene_audit.py \
-              --root candidate --base base --stale-days 90 > "$report_file"
+            python3 base/research/tools/research_hygiene_audit.py \
+              --root candidate/research --base base/research --stale-days 90 > "$report_file"
           else
-            python3 base/tools/research_hygiene_audit.py \
-              --root base --stale-days 90 > "$report_file"
+            python3 base/research/tools/research_hygiene_audit.py \
+              --root base/research --stale-days 90 > "$report_file"
           fi
           cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
           delimiter="REPORT_$(python3 -c 'import secrets; print(secrets.token_hex(16))')"

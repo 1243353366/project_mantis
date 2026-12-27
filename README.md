@@ -11,6 +11,7 @@
 ## Defensive research
 
 The NemesIIS / ARTEX defensive research, tools, fixtures, and tests are included in [`research/`](research/README.md). Run its tools only against local synthetic data or systems you own or are explicitly authorized to test.
+Browse the [research index](research/index.html) or see its [AI reading guide](research/llms.txt). The static site is designed to publish from `research/` on GitHub Pages or any static host.
 
 ## Install Mantis
 
