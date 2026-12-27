@@ -74,7 +74,7 @@ def test_repository_homepage_exposes_research_and_crawler_guides():
     assert (repository_root / "sitemap.xml").is_file()
 
 
-def test_jekyll_includes_indexed_files_excluded_by_default():
+def test_jekyll_includes_the_main_report_excluded_by_default():
     repository_root = RESEARCH_ROOT.parent
     config = (repository_root / "_config.yml").read_text(encoding="utf-8")
     included_files = {
@@ -82,9 +82,4 @@ def test_jekyll_includes_indexed_files_excluded_by_default():
         for line in config.splitlines()
         if line.startswith("  - ")
     }
-    assert {
-        "research/README.md",
-        "research/honeypot-tarpit/README.md",
-        "research/fixtures/benign.json",
-        "research/fixtures/positive-control.json",
-    } <= included_files
+    assert "research/README.md" in included_files

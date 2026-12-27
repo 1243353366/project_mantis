@@ -9,9 +9,9 @@
 - [Source manifest](sources.json): machine-readable source records; preserve their evidence metadata.
 
 ## Safe local materials
-- [Benign synthetic fixture](fixtures/benign.json)
-- [Positive-control synthetic fixture](fixtures/positive-control.json)
-- [Local tarpit documentation](honeypot-tarpit/README.html)
+- [Benign synthetic fixture](https://github.com/1243353366/project_mantis/blob/main/research/fixtures/benign.json)
+- [Positive-control synthetic fixture](https://github.com/1243353366/project_mantis/blob/main/research/fixtures/positive-control.json)
+- [Local tarpit documentation](https://github.com/1243353366/project_mantis/blob/main/research/honeypot-tarpit/README.md)
 - [Standalone local illustration](shadow-graph.html)
 
 ## Interpretation and boundaries
