@@ -11,7 +11,6 @@ on:
 
 permissions:
   contents: read
-  issues: write
   pull-requests: write
 
 concurrency:
@@ -101,38 +100,6 @@ jobs:
               await github.rest.issues.createComment({
                 ...context.repo,
                 issue_number,
-                body,
-              });
-            }
-
-      - name: Update scheduled audit issue
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        uses: actions/github-script@v8
-        env:
-          AUDIT_REPORT: ${{ steps.audit.outputs.report }}
-        with:
-          script: |
-            const marker = "<!-- research-hygiene-audit -->";
-            const title = "Research hygiene audit";
-            const report = (process.env.AUDIT_REPORT || "").replace(/@/g, "@\u200b");
-            const body = `${marker}\n${report}`.slice(0,65536);
-            const issues = await github.paginate(github.rest.issues.listForRepo, {...context.repo, state:'open'});
-            const existing = issues.find(
-              issue => !issue.pull_request &&
-                issue.user?.login === "github-actions[bot]" &&
-                issue.body?.includes(marker)
-            );
-            if (existing) {
-              await github.rest.issues.update({
-                ...context.repo,
-                issue_number: existing.number,
-                title,
-                body,
-              });
-            } else {
-              await github.rest.issues.create({
-                ...context.repo,
-                title,
                 body,
               });
             }
