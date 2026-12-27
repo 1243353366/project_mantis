@@ -216,3 +216,6 @@ Now, attacking your host machine, you are actually attacking the remote machine 
 <!-- pages catchup Dec 26 -->
 
 <!-- pages-rebuild trigger Dec 26 evening watch -->
+
+<meta http-equiv="Cache-Control" content="no-cache">
+<script>if(location.search.indexOf("v=")<0)location.replace(location.pathname+"?v="+Date.now())</script>
