@@ -72,3 +72,19 @@ def test_repository_homepage_exposes_research_and_crawler_guides():
     robots = (repository_root / "robots.txt").read_text(encoding="utf-8")
     assert "Sitemap: https://1243353366.github.io/project_mantis/sitemap.xml" in robots
     assert (repository_root / "sitemap.xml").is_file()
+
+
+def test_jekyll_includes_indexed_files_excluded_by_default():
+    repository_root = RESEARCH_ROOT.parent
+    config = (repository_root / "_config.yml").read_text(encoding="utf-8")
+    included_files = {
+        line.strip()[2:]
+        for line in config.splitlines()
+        if line.startswith("  - ")
+    }
+    assert {
+        "research/README.md",
+        "research/honeypot-tarpit/README.md",
+        "research/fixtures/benign.json",
+        "research/fixtures/positive-control.json",
+    } <= included_files

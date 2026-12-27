@@ -1,4 +1,9 @@
 theme: jekyll-theme-primer
+include:
+  - research/README.md
+  - research/honeypot-tarpit/README.md
+  - research/fixtures/benign.json
+  - research/fixtures/positive-control.json
 exclude:
   - research/experiments
   - research/fixtures
