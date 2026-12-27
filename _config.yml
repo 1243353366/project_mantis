@@ -1,0 +1,8 @@
+theme: jekyll-theme-primer
+exclude:
+  - research/experiments
+  - research/fixtures
+  - research/honeypot-tarpit
+  - research/offline
+  - research/tools
+  - research/tests
